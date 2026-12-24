@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 18 次提交 · **千界花园 G3 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-memristor/commits/main) · **千界花园 G3 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 在成熟 HfO₂ 类电致变阻平台上回答四个问题：**电导能否被脉冲连续可逆调节、统计定义下有几个可区分状态、读取是否改写状态、器件间/循环间差异多大**。
 
@@ -52,8 +52,8 @@ python3 garden-memristor/tools/state_count.py --csv /tmp/g.csv --k 2
 
 | 项目 | 关系 |
 |---|---|
-| [garden-benchmark](https://github.com/yimeng2026/garden-benchmark) | 仿真参数注入 |
-| [garden-nv-char](https://github.com/yimeng2026/garden-nv-char) | 表征服务 |
-| [garden-opt-baseline](https://github.com/yimeng2026/garden-opt-baseline) | 预算对齐对照 |
+| [garden-benchmark](https://github.com/YIMENGLAOSHI/garden-benchmark) | 仿真参数注入 |
+| [garden-nv-char](https://github.com/YIMENGLAOSHI/garden-nv-char) | 表征服务 |
+| [garden-opt-baseline](https://github.com/YIMENGLAOSHI/garden-opt-baseline) | 预算对齐对照 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
